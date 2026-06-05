@@ -1,2 +1,2 @@
-# ML-JDParser
-ML based JD parser
+# SkillBased-JDParser
+Skill based JD parser
